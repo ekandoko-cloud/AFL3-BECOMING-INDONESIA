@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kisah — Ganti Nama</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="reading-progress"></div>
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="navbar-logo">
+      <span class="logo-cjk">名</span>
+      <div><span class="logo-text">Ganti Nama</span><span class="logo-sub">Becoming Indonesia</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="sejarah.html">Sejarah</a></li>
+      <li><a href="kisah.html">Kisah</a></li>
+      <li><a href="dampak.html">Dampak</a></li>
+      <li><a href="sumber.html">Sumber</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <button id="theme-toggle" aria-label="Toggle mode" title="Mode Gelap (Midnight Red)">🌙</button>
+    </div>
+  </div>
+</nav>
+<div class="ticker-wrap"><div class="ticker-track">
+  <span class="ticker-item">Kisah Nyata · Kesaksian Warga <span class="ticker-sep">人</span></span>
+  <span class="ticker-item">Yap Thiam Hien — Penolak Berani <span class="ticker-sep">名</span></span>
+  <span class="ticker-item">Liem Sioe Liong → Sudono Salim <span class="ticker-sep">改</span></span>
+  <span class="ticker-item">Kwok Kie Fo → Djoko Susanto <span class="ticker-sep">名</span></span>
+  <span class="ticker-item">Kurniadi — Dipaksa demi Sekolah <span class="ticker-sep">人</span></span>
+  <span class="ticker-item">Kisah Nyata · Kesaksian Warga <span class="ticker-sep">名</span></span>
+  <span class="ticker-item">Yap Thiam Hien — Penolak Berani <span class="ticker-sep">改</span></span>
+  <span class="ticker-item">Liem Sioe Liong → Sudono Salim <span class="ticker-sep">名</span></span>
+  <span class="ticker-item">Kwok Kie Fo → Djoko Susanto <span class="ticker-sep">改</span></span>
+  <span class="ticker-item">Kurniadi — Dipaksa demi Sekolah <span class="ticker-sep">人</span></span>
+</div></div>
+
+<section class="hero" style="padding:4rem 0 3rem;">
+  <div class="container">
+    <div class="hero-label">Halaman 3 · Kisah & Wawancara</div>
+    <h1>Mereka yang <span>Hidup</span><br>di Bawah Tekanan</h1>
+    <p>Kisah nyata individu yang terdampak kebijakan ganti nama — yang tunduk, yang menolak, dan yang menanggung dua nama seumur hidup.</p>
+  </div>
+</section>
+
+<!-- FILTER -->
+<section class="section" style="padding-top:3rem;">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <div class="label">Filter Kisah</div>
+      <h2>Beragam Pilihan, Satu Tekanan</h2>
+    </div>
+    <div class="filter-bar">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" onclick="applyKisahFilter('all', this)">Semua</button>
+      <button type="button" class="filter-btn" data-filter="tunduk" aria-pressed="false" onclick="applyKisahFilter('tunduk', this)">Yang Mengganti</button>
+      <button type="button" class="filter-btn" data-filter="tolak" aria-pressed="false" onclick="applyKisahFilter('tolak', this)">Yang Menolak</button>
+      <button type="button" class="filter-btn" data-filter="tokoh" aria-pressed="false" onclick="applyKisahFilter('tokoh', this)">Tokoh Publik</button>
+    </div>
+
+
+    <div class="card-grid stagger fade-in">
+
+      <div class="card" data-cat="tunduk">
+        <div class="neo-tag" style="margin-bottom:1rem;background:var(--red);color:var(--white);">Yang Mengganti</div>
+        <h3>Kurniadi Saputra</h3>
+        <p style="font-size:.85rem;color:#666;margin-bottom:.75rem;"><em>Nama asli tidak diungkap · Warga Bogor</em></p>
+        <p style="font-size:.95rem;margin-bottom:1rem;">"Kalau tidak ganti nama, saya tidak bisa sekolah. Kan tidak boleh daftar ke mana-mana — saya harus mengubah nama saya jadi Kurniadi Saputra, <strong>dirubah paksa istilahnya</strong>."</p>
+        <p style="font-size:.9rem;color:#555;">Kesaksiannya disampaikan di Klenteng Hok Tek Bio Ciampea, Kabupaten Bogor, pada Februari 2026 — membuktikan bahwa kebijakan ini bukan hanya menarget orang dewasa, tetapi juga anak-anak yang ingin mengenyam pendidikan.</p>
+        <div class="neo-tag" style="margin-top:1rem;">Sumber: Kompas.com, Feb 2026</div>
+      </div>
+
+      <div class="card" data-cat="tokoh">
+        <div class="neo-tag" style="margin-bottom:1rem;background:var(--gold);">Tokoh Publik</div>
+        <h3>Liem Sioe Liong → Sudono Salim</h3>
+        <p style="font-size:.85rem;color:#666;margin-bottom:.75rem;"><em>Pendiri Indomie & Grup Salim</em></p>
+        <p style="font-size:.95rem;margin-bottom:1rem;">Salah satu konglomerat terbesar Indonesia ini mengganti nama Tionghoanya menjadi nama berbunyi Indonesia. Ini mencerminkan bagaimana bahkan kalangan pebisnis terkuat pun harus "menyesuaikan diri" dengan tekanan rezim.</p>
+        <p style="font-size:.9rem;color:#555;">Penguasa Orde Baru menilai pengusaha Tionghoa bisa dimobilisasi untuk mengembangkan proyek nasional — sebuah "deal" yang harganya adalah identitas budaya.</p>
+        <div class="neo-tag" style="margin-top:1rem;">Sumber: The Stance.id, 2026</div>
+      </div>
+
+      <div class="card" data-cat="tokoh">
+        <div class="neo-tag" style="margin-bottom:1rem;background:var(--gold);">Tokoh Publik</div>
+        <h3>Kwok Kie Fo → Djoko Susanto</h3>
+        <p style="font-size:.85rem;color:#666;margin-bottom:.75rem;"><em>Pendiri Alfamart</em></p>
+        <p style="font-size:.95rem;margin-bottom:1rem;">Pemilik jaringan minimarket terbesar di Indonesia ini adalah contoh lain dari bagaimana nama "Indonesia" yang kita kenal hari ini menyimpan nama Tionghoa yang tersembunyi di baliknya.</p>
+        <p style="font-size:.9rem;color:#555;">Fakta ini bukan kebetulan — melainkan konsekuensi sistematis dari kebijakan yang memaksa satu generasi menyembunyikan asal-usul mereka.</p>
+        <div class="neo-tag" style="margin-top:1rem;">Sumber: The Stance.id, 2026</div>
+      </div>
+
+      <div class="card" data-cat="tolak" style="border-color:var(--gold);box-shadow:5px 5px 0 var(--gold-dark);">
+        <div class="neo-tag" style="margin-bottom:1rem;background:var(--black);color:var(--gold);">Yang Menolak</div>
+        <h3>Yap Thiam Hien</h3>
+        <p style="font-size:.85rem;color:#666;margin-bottom:.75rem;"><em>Pengacara HAM terkemuka Indonesia</em></p>
+        <p style="font-size:.95rem;margin-bottom:1rem;">Satu-satunya suara yang secara terang-terangan mengkritik euforia ganti nama. Ia menyebut antusiasme tersebut sebagai bentuk "<strong>oportunisme</strong>" dan rasionalisasi dari rasa takut yang mendalam terhadap rasisme.</p>
+        <p style="font-size:.9rem;color:#555;">Yap, bersama Kwik Kian Gie, memilih mempertahankan nama Tionghoa mereka sebagai bentuk perlawanan terhadap asimilasi paksa. Keberanian ini membayar mahal secara sosial dan profesional.</p>
+        <div class="neo-tag" style="margin-top:1rem;">Sumber: Coppel, 1983 · Wikipedia ID</div>
+      </div>
+
+      <div class="card" data-cat="tolak">
+        <div class="neo-tag" style="margin-bottom:1rem;background:var(--black);color:var(--gold);">Yang Menolak</div>
+        <h3>Kwik Kian Gie</h3>
+        <p style="font-size:.85rem;color:#666;margin-bottom:.75rem;"><em>Ekonom & Politisi Indonesia</em></p>
+        <p style="font-size:.95rem;margin-bottom:1rem;">Bersama Yap Thiam Hien, Kwik Kian Gie adalah di antara sedikit tokoh Tionghoa-Indonesia yang secara sadar dan terbuka mempertahankan nama Tionghoanya di tengah tekanan Orde Baru.</p>
+        <p style="font-size:.9rem;color:#555;">Kemudian hari, Kwik menjadi Menteri Koordinator Ekonomi di era Reformasi — membuktikan bahwa mempertahankan identitas tidak harus berarti menutup diri dari partisipasi nasional.</p>
+        <div class="neo-tag" style="margin-top:1rem;">Sumber: Wikipedia ID</div>
+      </div>
+
+      <div class="card" data-cat="tunduk">
+        <div class="neo-tag" style="margin-bottom:1rem;background:var(--red);color:var(--white);">Dualitas Identitas</div>
+        <h3>Mayoritas Tanpa Nama</h3>
+        <p style="font-size:.85rem;color:#666;margin-bottom:.75rem;"><em>Jutaan warga anonim, seluruh Indonesia</em></p>
+        <p style="font-size:.95rem;margin-bottom:1rem;">Sebagian besar warga Tionghoa tidak memiliki pilihan — mereka menggunakan nama Indonesia untuk "<strong>keamanan sosial</strong>" sementara proses hukum penggantian nama resmi terbengkalai. Mereka hidup dalam dua dunia: nama "aman" di ruang publik, nama asli di rumah.</p>
+        <p style="font-size:.9rem;color:#555;">Kondisi ini melahirkan dualitas identitas yang traumatis — sebuah luka yang diteruskan dari generasi ke generasi sebagai <em>generational trauma</em>.</p>
+        <div class="neo-tag" style="margin-top:1rem;">Sumber: Coppel, 1983 · Magdalene.co, 2023</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- NAMA BESAR -->
+<section class="section" style="background:var(--black);padding:3rem 0;">
+  <div class="container">
+    <div class="section-heading fade-in" style="color:var(--white);">
+      <div class="label" style="color:var(--gold);">Nama di Balik Nama</div>
+      <h2 style="color:var(--white);border-bottom-color:var(--gold);">Tokoh dengan Dua Nama</h2>
+    </div>
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;min-width:600px;" class="fade-in">
+        <thead>
+          <tr style="background:var(--red);">
+            <th style="padding:1rem;text-align:left;color:var(--gold);border:2px solid var(--gold);font-family:var(--font-body);">Nama Tionghoa Asli</th>
+            <th style="padding:1rem;text-align:left;color:var(--gold);border:2px solid var(--gold);font-family:var(--font-body);">Nama Indonesia</th>
+            <th style="padding:1rem;text-align:left;color:var(--gold);border:2px solid var(--gold);font-family:var(--font-body);">Dikenal Sebagai</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.1);">
+            <td style="padding:.9rem 1rem;color:var(--cream);border:1px solid rgba(255,255,255,.15);font-family:var(--font-cjk);">Liem Sioe Liong</td>
+            <td style="padding:.9rem 1rem;color:var(--gold);border:1px solid rgba(255,255,255,.15);font-weight:700;">Sudono Salim</td>
+            <td style="padding:.9rem 1rem;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.15);font-size:.9rem;">Pendiri Grup Salim & Indomie</td>
+          </tr>
+          <tr style="background:rgba(255,255,255,.03);border-bottom:1px solid rgba(255,255,255,.1);">
+            <td style="padding:.9rem 1rem;color:var(--cream);border:1px solid rgba(255,255,255,.15);font-family:var(--font-cjk);">Kwok Kie Fo</td>
+            <td style="padding:.9rem 1rem;color:var(--gold);border:1px solid rgba(255,255,255,.15);font-weight:700;">Djoko Susanto</td>
+            <td style="padding:.9rem 1rem;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.15);font-size:.9rem;">Pendiri Alfamart</td>
+          </tr>
+          <tr style="background:rgba(255,255,255,.05);">
+            <td style="padding:.9rem 1rem;color:var(--cream);border:1px solid rgba(255,255,255,.15);font-family:var(--font-cjk);">Sofjan Wanandi (Liem Bian Koen)</td>
+            <td style="padding:.9rem 1rem;color:var(--gold);border:1px solid rgba(255,255,255,.15);font-weight:700;">Sofjan Wanandi</td>
+            <td style="padding:.9rem 1rem;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.15);font-size:.9rem;">Pengusaha & Tokoh Tionghoa-Indonesia</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:rgba(255,255,255,.5);font-size:.8rem;margin-top:1rem;">Catatan: Keluarga Wanandi, Salim, dan Soerjadjaja adalah di antara yang mengikuti kebijakan ganti nama (Sumber: Wikipedia ID)</p>
+  </div>
+</section>
+
+<!-- PERDEBATAN INTELEKTUAL -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <div class="label">Perdebatan Ideologi</div>
+      <h2>Pro & Kontra Ganti Nama</h2>
+    </div>
+    <div class="split fade-in">
+      <div>
+        <div style="background:var(--red);color:var(--white);border:var(--border);box-shadow:var(--shadow-lg);padding:1.5rem;margin-bottom:0;">
+          <div class="neo-tag" style="background:var(--gold);color:var(--black);margin-bottom:1rem;">PRO — Kubu LPKB</div>
+          <h3 style="color:var(--gold);margin-bottom:.75rem;">Harry Tjan Silalahi & LPKB</h3>
+          <ul style="list-style:none;display:grid;gap:.75rem;">
+            <li style="padding:.75rem;background:rgba(255,255,255,.1);border-left:3px solid var(--gold);">Ganti nama adalah langkah menuju masyarakat Indonesia yang homogen dan harmonis</li>
+            <li style="padding:.75rem;background:rgba(255,255,255,.1);border-left:3px solid var(--gold);">Penolakan menunjukkan <em>mental block</em> dan egoisme pribadi</li>
+            <li style="padding:.75rem;background:rgba(255,255,255,.1);border-left:3px solid var(--gold);">Nama Indonesia mempertegas kesetiaan kepada negara dan memudahkan penerimaan sosial</li>
+            <li style="padding:.75rem;background:rgba(255,255,255,.1);border-left:3px solid var(--gold);">Menghapus "eksklusivisme rasial" yang dianggap menghambat persatuan</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div style="background:var(--gold);border:var(--border);box-shadow:var(--shadow-lg);padding:1.5rem;">
+          <div class="neo-tag" style="background:var(--black);color:var(--gold);margin-bottom:1rem;">KONTRA — Kaum Intelektual</div>
+          <h3 style="margin-bottom:.75rem;">Yap Thiam Hien & Kaum Penolak</h3>
+          <ul style="list-style:none;display:grid;gap:.75rem;">
+            <li style="padding:.75rem;background:rgba(0,0,0,.08);border-left:3px solid var(--black);">Antusiasme ganti nama adalah "oportunisme" yang dibalut rasa takut</li>
+            <li style="padding:.75rem;background:rgba(0,0,0,.08);border-left:3px solid var(--black);">Identitas budaya bukan hambatan persatuan — ia adalah bagian dari pluralisme Indonesia</li>
+            <li style="padding:.75rem;background:rgba(0,0,0,.08);border-left:3px solid var(--black);">Kebijakan ini pada hakikatnya mengikis identitas budaya asli dan melahirkan "nama non-Tionghoa pada wajah Tionghoa"</li>
+            <li style="padding:.75rem;background:rgba(0,0,0,.08);border-left:3px solid var(--black);">Kesetiaan sejati tidak diukur dari bunyi sebuah nama</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-cjk">名改</div>
+        <h4>Ganti Nama</h4>
+        <p style="font-size:.9rem;color:rgba(255,255,255,.65);max-width:300px;">Proyek riset arsip AFL 3 — Becoming Indonesia.</p>
+        <p style="font-size:.85rem;color:rgba(255,255,255,.65);margin-top:.75rem;">Ezekiel Reuben Kandoko - 1076012510028<br><a href="mailto:ekandoko@student.ciputra.ac.id" style="color:rgba(255,255,255,.75);text-decoration:underline;">ekandoko@student.ciputra.ac.id</a><br><a href="tel:+6283833175104" style="color:rgba(255,255,255,.75);text-decoration:underline;">+62 838-3317-5104</a></p>
+      </div>
+      <div>
+        <h4>Halaman</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="sejarah.html">Sejarah</a></li>
+          <li><a href="kisah.html">Kisah & Wawancara</a></li>
+          <li><a href="dampak.html">Dampak & Refleksi</a></li>
+          <li><a href="sumber.html">Daftar Sumber</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sumber Utama</h4>
+        <ul>
+          <li><a href="sumber.html#buku1">Indonesian Chinese in Crisis — Coppel</a></li>
+          <li><a href="sumber.html#buku3">The Chinese in Southeast Asia — Purcell</a></li>
+          <li><a href="sumber.html#perpres">Perpres No. 127/1966</a></li>
+          <li><a href="sumber.html#kompas">Kompas.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Proyek Riset Arsip — Koleksi Perpustakaan</span>
+      <span>Ezekiel Reuben Kandoko - 1076012510028</span>
+    </div>
+  </div>
+</footer>
+<button id="back-to-top" aria-label="Kembali ke atas">↑</button>
+<script src="main.js"></script>
+</body>
+</html>
